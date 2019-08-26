@@ -14,23 +14,27 @@
   - フェンダー切り上げ
 - アンテナ撤去
 - センターシングルメーター
-  - ![e1897fcb6aa5c9dee7de8804b4c0312a](https://user-images.githubusercontent.com/46774723/63645607-5edd3a80-c73d-11e9-87c5-18bf6c11efd3.jpg)
+  - イメージ ⬇️ 
+    - ![e1897fcb6aa5c9dee7de8804b4c0312a](https://user-images.githubusercontent.com/46774723/63645607-5edd3a80-c73d-11e9-87c5-18bf6c11efd3.jpg)
 - ロールケージ
   - メーカー問わず
   - 6点
   - サイドバー
   - 斜行バー
   - リアセンターバー
-  - ![image](https://user-images.githubusercontent.com/46774723/63645977-e4181d80-c744-11e9-9809-0cd59084f039.png)
+  - イメージ ⬇️ 
+    - ![image](https://user-images.githubusercontent.com/46774723/63645977-e4181d80-c744-11e9-9809-0cd59084f039.png)
 - リアシート撤去
 - リアポケット撤去
 - シート固定
   - シートベルト後ろ
 - ジャッキポイント追加
-  - ![DSC05911](https://user-images.githubusercontent.com/46774723/63645613-8b915200-c73d-11e9-9692-80238355cd89.jpg)
+  - イメージ ⬇️ 
+    - ![DSC05911](https://user-images.githubusercontent.com/46774723/63645613-8b915200-c73d-11e9-9692-80238355cd89.jpg)
   - ウマ用も
 - ヒーターバルブ撤去
 - グリルボタン
+- 天井内張り黒
 
 ## お金と相談1
 - ジョンローズサイドスカート
