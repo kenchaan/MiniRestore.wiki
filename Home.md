@@ -14,25 +14,7 @@
 
 ## 必須
 ### カスタム
-- ロールケージ
-  - メーカー問わず
-  - 6点
-  - サイドバー
-  - 斜行バー
-  - リアセンターバー
-  - イメージ :arrow_down: 
-    - ![image](https://user-images.githubusercontent.com/46774723/63645977-e4181d80-c744-11e9-9809-0cd59084f039.png)
-- リアシート撤去
-  - イメージ :arrow_down: 
-    - ![e76efa21bd71ce4cbed99566ff19e315](https://user-images.githubusercontent.com/46774723/63934009-58c8c000-ca95-11e9-8e22-edd1c5daf089.jpg)
-    - ![1acb7a81be9c54c89afdcdf107a4d5a5](https://user-images.githubusercontent.com/46774723/63934131-9c232e80-ca95-11e9-88fb-dc6b4664f034.jpg)
-- リアポケット撤去
-- シート固定
-  - シートベルト後ろ
-- ジャッキポイント追加
-  - イメージ ⬇️ 
-    - ![DSC05911](https://user-images.githubusercontent.com/46774723/63645613-8b915200-c73d-11e9-9692-80238355cd89.jpg)
-  - ウマ用も
+
 - ヒーターバルブ撤去
 - グリルボタン
 - 天井内張り黒
