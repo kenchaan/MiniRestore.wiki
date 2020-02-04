@@ -1,6 +1,6 @@
 大分類 | 小分類 | 絶対やる | お金あったらやる
 -- | -- | -- | --
-外装 | - | [基本](https://github.com/kenchaan/MiniRestore/wiki/%E8%A6%8B%E3%81%9F%E7%9B%AE) |  
+外装 | - | [基本](https://github.com/kenchaan/MiniRestore/wiki/%E5%A4%96%E8%A3%85%EF%BC%9A%E5%9F%BA%E6%9C%AC) |  
   | 足回り | 足回り強化
   | その他 | サビ取り | サンルーフ
   |   | 不要な穴埋め
