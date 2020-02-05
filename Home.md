@@ -1,6 +1,6 @@
 ## 板金が必要そうなこと
 ### 外装
-- [基本はこんな感じ](https://github.com/kenchaan/MiniRestore/wiki/%E5%A4%96%E8%A3%85%EF%BC%9A%E5%9F%BA%E6%9C%AC)
+- [見た目はこんな感じ](https://github.com/kenchaan/MiniRestore/wiki/%E5%A4%96%E8%A3%85%EF%BC%9A%E5%9F%BA%E6%9C%AC)
 - サビ取り
 - 歪み取り
   - ダッシュボード
